@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRIMENEX - Alerts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 25px;
+    background: #E8E3D8;
+    color: #34372F;
+}
+
+.header {
+    text-align: center;
+    background: #F8F6F1;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.header h2 {
+    color: #34372F;
+}
+
+.header p {
+    color: #B3262D;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #D7D0C2;
+}
+
+.section {
+    background: #F8F6F1;
+    border: 1px solid #D7D0C2;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.section h3 {
+    color: #34372F;
+    border-left: 4px solid #B3262D;
+    padding-left: 10px;
+}
+
+.search {
+    margin: 15px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #D7D0C2;
+    padding: 11px 6px;
+    text-align: center;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+th {
+    background: #34372F;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #F0EDE5;
+}
+
+tr:hover {
+    background: #E8E3D8;
+}
+
+input, select, textarea {
+    max-width: 100%;
+    padding: 11px;
+    margin: 6px;
+    border: 1px solid #D7D0C2;
+    border-radius: 8px;
+    background: white;
+    color: #34372F;
+}
+
+textarea {
+    width: 100%;
+    resize: vertical;
+}
+
+button {
+    padding: 11px 18px;
+    margin: 6px;
+    border: none;
+    border-radius: 8px;
+    background: #000000;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover,
+button:active,
+button:focus {
+    background: #000000;
+}
+
+.details {
+    margin-top: 20px;
+    padding: 12px;
+    background: #F0EDE5;
+    border-radius: 10px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 25px;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .section {
+        padding: 14px;
+        overflow-x: auto;
+    }
+
+    th, td {
+        font-size: 10px;
+        padding: 7px 3px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        margin: 6px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h2>CRIMENEX</h2>
+    <p>CONNECT • ANALYZE • SOLVE</p>
+    <h2>OFFICER - ALERTS</h2>
+    <hr>
+</div>
+
+<div class="section">
+    <h3>1. ALERT SUMMARY</h3>
+
+    <p>Total Alerts: 10</p>
+    <p>High Priority: 3</p>
+    <p>Medium Priority: 4</p>
+    <p>Low Priority: 3</p>
+    <p>Pending Verification: 5</p>
+</div>
+
+<div class="section">
+    <h3>2. SEARCH AND FILTER ALERTS</h3>
+
+    <div class="search">
+        <label>Search Alert:</label>
+        <input type="text" placeholder="Enter Alert ID or Case ID">
+        <button>Search</button>
+    </div>
+
+    <label>Priority:</label>
+    <select>
+        <option>All Priorities</option>
+        <option>High</option>
+        <option>Medium</option>
+        <option>Low</option>
+    </select>
+
+    <label>Status:</label>
+    <select>
+        <option>All Status</option>
+        <option>Pending</option>
+        <option>Under Review</option>
+        <option>Verified</option>
+        <option>Not Confirmed</option>
+    </select>
+
+    <button>Apply Filter</button>
+</div>
+
+<div class="section">
+    <h3>3. ACTIVE ALERTS</h3>
+
+    <table>
+        <tr>
+            <th>Alert ID</th>
+            <th>Case ID</th>
+            <th>Alert Type</th>
+            <th>Priority</th>
+            <th>Date</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>ALT-101</td>
+            <td>TN-2026-1187</td>
+            <td>Communication Pattern</td>
+            <td>High</td>
+            <td>20-11-2026</td>
+            <td>Pending</td>
+        </tr>
+
+        <tr>
+            <td>ALT-102</td>
+            <td>TN-2026-1132</td>
+            <td>Unusual Transaction</td>
+            <td>Medium</td>
+            <td>20-11-2026</td>
+            <td>Under Review</td>
+        </tr>
+
+        <tr>
+            <td>ALT-103</td>
+            <td>TN-2026-1098</td>
+            <td>Identity Record Match</td>
+            <td>Medium</td>
+            <td>19-11-2026</td>
+            <td>Pending</td>
+        </tr>
+
+        <tr>
+            <td>ALT-104</td>
+            <td>TN-2026-1043</td>
+            <td>New Location Record</td>
+            <td>Low</td>
+            <td>18-11-2026</td>
+            <td>Verified</td>
+        </tr>
+    </table>
+</div>
+
+<div class="section">
+    <h3>4. ALERT DETAILS</h3>
+
+    <label>Enter Alert ID:</label>
+    <input type="text" placeholder="Enter Alert ID">
+
+    <button>View Details</button>
+
+    <div class="details">
+        <p>Alert ID:</p>
+        <p>Case ID:</p>
+        <p>Alert Type:</p>
+        <p>Description:</p>
+        <p>Priority:</p>
+        <p>Date & Time:</p>
+        <p>Related Records:</p>
+    </div>
+</div>
+
+<div class="section">
+    <h3>5. ALERT VERIFICATION</h3>
+
+    <label>Verification Status:</label>
+
+    <select>
+        <option>Select Status</option>
+        <option>Under Review</option>
+        <option>Verified</option>
+        <option>Not Confirmed</option>
+    </select>
+
+    <br><br>
+
+    <label>Officer Remarks:</label>
+
+    <br>
+
+    <textarea rows="4" cols="50"
+    placeholder="Enter verification remarks"></textarea>
+
+    <br><br>
+
+    <button>Update Status</button>
+    <button>Escalate to Admin</button>
+</div>
+
+<div class="footer">
+    <button>Reset</button>
+
+    <button onclick="history.back()">
+        Back to Dashboard
+    </button>
+</div>
+
+</body>
+</html>

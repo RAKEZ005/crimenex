@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Create New Officer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 20px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: #E8E3D8;
+    color: #34372F;
+}
+
+.container {
+    width: 100%;
+    max-width: 350px;
+    padding: 24px;
+    background: #F8F6F1;
+    border: 1px solid #D7D0C2;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(54,47,35,0.12);
+}
+
+h2 {
+    font-size: 21px;
+    margin-top: 5px;
+    color: #34372F;
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-size: 13px;
+    margin-top: 12px;
+    color: #555448;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border: 1px solid #D8D2C6;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #34372F;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #505648;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h2>Create New Officer Account</h2>
+
+<form>
+<label>Officer Name</label>
+<input type="text" placeholder="Enter Officer Name">
+
+<label>Officer ID</label>
+<input type="text" placeholder="Enter Officer ID">
+
+<label>Department</label>
+<input type="text" placeholder="Enter Department">
+
+<label>Mobile Number</label>
+<input type="tel" placeholder="Enter Mobile Number">
+
+<label>Email</label>
+<input type="email" placeholder="Enter Email">
+
+<label>Password</label>
+<input type="password" placeholder="Enter Password">
+
+<button type="submit">Create Account</button>
+</form>
+
+</div>
+</body>
+</html>

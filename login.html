@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crime Nex - Login</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 16px;
+            font-family: Arial, sans-serif;
+            background: #E8E3D8;
+            color: #292821;
+        }
+
+        .login-card {
+            position: relative;
+            width: 100%;
+            max-width: 430px;
+            padding: 42px 38px;
+            text-align: center;
+            background: #F8F6F1;
+            border: 1px solid #d7d0c2;
+            border-radius: 20px;
+            box-shadow: 0 18px 45px rgba(54,47,35,0.12);
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .logo img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
+            border-radius: 14px;
+        }
+
+        h1 {
+            color: #34372F;
+            font-size: 23px;
+            letter-spacing: 1.4px;
+        }
+
+        h3 {
+            margin-top: 28px;
+            color: #49483F;
+        }
+
+        .subtitle {
+            color: #777365;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .field {
+            width: 100%;
+            margin: 10px 0;
+            padding: 14px 15px;
+            border: 1px solid #d8d2c6;
+            border-radius: 10px;
+            background: white;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .field:focus {
+            border-color: #666B5B;
+            box-shadow: 0 0 0 3px rgba(102,107,91,0.13);
+        }
+
+        .remember {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 15px 0;
+            color: #625F54;
+            font-size: 13px;
+        }
+
+        .remember input {
+            accent-color: #34372F;
+        }
+
+        a {
+            color: #656B59;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 13px;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            background: #000000;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover,
+        button:active,
+        button:focus {
+            background: #000000;
+            transform: translateY(-1px);
+        }
+
+        .secondary-button {
+            margin-top: 10px;
+            background: transparent;
+            color: #34372F;
+            border: 1px solid #aaa493;
+        }
+
+        .secondary-button:hover {
+            background: #eeeadf;
+            color: #292821;
+        }
+
+        .request-account {
+            margin-top: 24px;
+            color: #777365;
+            font-size: 13px;
+        }
+
+        .footer {
+            margin-top: 25px;
+            padding-top: 18px;
+            border-top: 1px solid #e2ddd2;
+            color: #858071;
+            font-size: 11px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 480px) {
+            .login-card {
+                padding: 32px 24px;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="login-card">
+
+        <div class="logo">
+            <img src="file:///C:/Users/rakes/Desktop/logo.jpeg%20-%20Copy.jpeg"
+                 alt="Crime Nex Logo">
+        </div>
+
+        <h1>CRIMINAL NETWORK ANALYSIS</h1>
+
+        <h3>Police Officer Login</h3>
+
+        <p class="subtitle">
+            Authorized Police Officers Only
+        </p>
+
+        <input class="field" id="field"
+               type="text"
+               placeholder="Police Officer ID">
+
+        <input class="field"
+               type="password"
+               placeholder="Password">
+
+        <label class="remember">
+            <input type="checkbox">
+            Remember Me
+        </label>
+
+        <p>
+            <a href="#">Forgot Password?</a>
+        </p>
+
+        <button type="button">Login</button>
+
+        <p class="request-account">
+            New Officer?
+            <a href="#">Request New Account</a>
+        </p>
+
+        <div class="footer">
+            Secure Access System<br>
+            Unauthorized Access is Prohibited
+        </div>
+
+    </main>
+
+</body>
+</html>

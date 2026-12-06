@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRIMENEX - View Network</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 25px;
+    background: #E8E3D8;
+    color: #34372F;
+}
+
+.header {
+    text-align: center;
+    background: #F8F6F1;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.header h2 {
+    color: #34372F;
+}
+
+.header p {
+    color: #B3262D;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #D7D0C2;
+}
+
+.section {
+    background: #F8F6F1;
+    border: 1px solid #D7D0C2;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.section h3,
+.network h3,
+.person h3 {
+    color: #34372F;
+    border-left: 4px solid #B3262D;
+    padding-left: 10px;
+}
+
+.search-box {
+    margin: 15px 0;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.network, .person {
+    background: #F8F6F1;
+    border: 1px solid #D7D0C2;
+    padding: 20px;
+    width: 50%;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.graph {
+    text-align: center;
+    padding: 25px 10px;
+    background: #34372F;
+    color: white;
+    border-radius: 12px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+input, select {
+    max-width: 100%;
+    padding: 11px;
+    margin: 6px;
+    border: 1px solid #D7D0C2;
+    border-radius: 8px;
+    background: white;
+    color: #34372F;
+}
+
+button {
+    padding: 11px 18px;
+    margin: 6px;
+    border: none;
+    border-radius: 8px;
+    background: #000000;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover 
+button:active
+button:focus{
+    background: #000000;
+color:white;
+}
+
+.footer {
+    text-align: center;
+    margin: 25px;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .network, .person {
+        width: 100%;
+    }
+
+    .section {
+        padding: 15px;
+    }
+
+    input, select {
+        width: 100%;
+        margin: 6px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h2>CRIMENEX</h2>
+    <p>CONNECT • ANALYZE • SOLVE</p>
+    <h2>OFFICER - VIEW NETWORK</h2>
+    <hr>
+</div>
+
+<div class="section">
+    <h3>1. EXPLORE NETWORK</h3>
+
+    <div class="search-box">
+        <label>Select Case ID:</label>
+        <select>
+            <option>Select Case</option>
+            <option>TN-2026-1187</option>
+            <option>TN-2026-1132</option>
+            <option>TN-2026-1098</option>
+        </select>
+    </div>
+
+    <div class="search-box">
+        <label>Search Person:</label>
+        <input type="text" placeholder="Enter Person Name">
+        <input type="text" placeholder="Enter Person ID">
+        <button>Search</button>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="network">
+        <h3>2. NETWORK GRAPH</h3>
+
+        <div class="graph">
+            <p>Person A -------- Person B</p>
+            <p>     |                 |</p>
+            <p>Person C -------- Person D</p>
+        </div>
+
+        <center>
+            <button>Zoom In</button>
+            <button>Zoom Out</button>
+            <button>Reset Graph</button>
+        </center>
+    </div>
+
+    <div class="person">
+        <h3>3. SELECTED PERSON DETAILS</h3>
+
+        <p>Person ID:</p>
+        <input type="text" placeholder="Person ID">
+
+        <p>Person Name:</p>
+        <input type="text" placeholder="Person Name">
+
+        <p>Related Case ID:</p>
+        <input type="text" placeholder="Case ID">
+
+        <br><br>
+        <button>View Details</button>
+    </div>
+
+</div>
+
+<div class="section">
+    <h3>4. CONNECTION DETAILS</h3>
+
+    <p>Connection Type:</p>
+    <select>
+        <option>Select Connection Type</option>
+        <option>Communication</option>
+        <option>Financial Records</option>
+        <option>Other Records</option>
+    </select>
+
+    <p>Data Source:</p>
+    <input type="text" placeholder="Data Source">
+
+    <p>Verification Status:</p>
+    <select>
+        <option>Select Status</option>
+        <option>Pending Verification</option>
+        <option>Verified</option>
+        <option>Not Confirmed</option>
+    </select>
+
+    <br><br>
+    <button>View Connection</button>
+</div>
+
+<div class="section">
+    <h3>5. COMPARE TWO PERSONS</h3>
+
+    <p>Person A Details:</p>
+    <input type="text" placeholder="Person A Name / ID">
+
+    <br>
+
+    <p>Person B Details:</p>
+    <input type="text" placeholder="Person B Name / ID">
+
+    <br><br>
+    <button>Check Connection</button>
+
+    <h3>Connection Analysis Result</h3>
+    <p>Result will appear here.</p>
+    <p>Connection Type:</p>
+    <p>Matching Records:</p>
+    <p>Verification Status:</p>
+</div>
+
+<div class="section">
+    <h3>6. SEARCH SUMMARY</h3>
+
+    <p>Records Checked:</p>
+    <p>Possible Matches:</p>
+    <p>Verified Connections:</p>
+    <p>Pending Verification:</p>
+</div>
+
+<div class="footer">
+    <button>Reset</button>
+
+    <button onclick="history.back()">
+        Back to Dashboard
+    </button>
+</div>
+
+</body>
+</html>

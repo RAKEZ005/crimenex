@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Forgot Password</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 20px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: #E8E3D8;
+    color: #34372F;
+}
+
+.container {
+    width: 100%;
+    max-width: 350px;
+    padding: 24px;
+    background: #F8F6F1;
+    border: 1px solid #D7D0C2;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(54,47,35,0.12);
+}
+
+h1 {
+    font-size: 20px;
+}
+
+h2 {
+    font-size: 19px;
+}
+
+h3 {
+    font-size: 16px;
+    color: #656B59;
+}
+
+p {
+    font-size: 13px;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    margin: 6px 0 12px;
+    border: 1px solid #D8D2C6;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    background: #34372F;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #505648;
+}
+
+a {
+    color: #656B59;
+    text-decoration: none;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Criminal Network Analysis System</h1>
+<h2>Welcome Officer!</h2>
+<h3>Forgot Password</h3>
+
+<p>Officer ID</p>
+<input type="text" placeholder="Enter Officer ID">
+
+<p>Registered Email ID</p>
+<input type="email" placeholder="Enter Email">
+
+<button type="button">Send OTP</button>
+
+<h3>OTP Verification</h3>
+
+<p>Enter OTP</p>
+<input type="text" placeholder="Enter 6 Digit OTP">
+
+<button type="button">Verify OTP</button>
+
+<p>
+<a href="officer.html">Back to Officer Login</a>
+</p>
+
+</div>
+
+</body>
+</html>
