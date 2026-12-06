@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRIMENEX Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #E8E3D8;
+            color: #34372F;
+        }
+
+        .sidebar {
+            width: 150px;
+            height: 100vh;
+            padding: 20px;
+            border-right: 1px solid #D7D0C2;
+            position: fixed;
+            display: flex;
+            flex-direction: column;
+            background: #E8E3D8;
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .logo img {
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        .menu button {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 7px;
+            text-align: left;
+        }
+
+        .logo-bottom {
+            margin-top: auto;
+            text-align: center;
+            padding: -3px 00;
+        }
+
+        .logo-bottom img {
+            width: 180px;
+            height: 180px;
+            object-fit: contain;
+        }
+
+        .main {
+            margin-left: 190px;
+            padding: 20px;
+        }
+
+        .welcome {
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .card {
+            background: #F8F6F1;
+            border: 1px solid #D7D0C2;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .content {
+            margin-top: 15px;
+        }
+
+        .section {
+            width: 65%;
+            background: #F8F6F1;
+            border: 1px solid #D7D0C2;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #D7D0C2;
+        }
+
+        th {
+            color: #656B59;
+        }
+
+        .status {
+            border: 1px solid #D7D0C2;
+            border-radius: 15px;
+            padding: 4px 8px;
+            color: #B3262D;
+        }
+
+        button {
+            background: #34372F;
+            color: #F8F6F1;
+            border: 1px solid #D7D0C2;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #656B59;
+        }
+
+        h2, h3 {
+            color: #34372F;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #D7D0C2;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <div class="logo">
+            <img src="C:\Users\poova\Downloads\app logo.jpeg" alt="Web logo">
+            <p>CONNECT • ANALYZE • SOLVE</p>
+        </div>
+
+        <div class="menu">
+            <button type="button">⌂ Dashboard</button>
+            <button type="button">⊕ New Investigation</button>
+            <button type="button">☁ Data Upload</button>
+            <button type="button">⌕ Search</button>
+            <button type="button">♧ View Network</button>
+            <button type="button">♟ Alerts</button>
+            <button type="button">▤ Reports</button>
+            <hr>
+            <button type="button">♟ Profile</button>
+            <button type="button">⚙ Settings</button>
+        </div>
+
+        <div class="logo-bottom">
+            <img src="C:\Users\poova\Downloads\emblem.jpeg" alt="Tamil Nadu Government Logo">
+        </div>
+
+    </div>
+
+    <div class="main">
+
+        <div class="welcome">
+            <p>Good morning,</p>
+            <p>Turning data into safer communities across Tamil Nadu.</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>New Investigation</h3>
+                <p>Create a new case and start analyzing.</p>
+            </div>
+
+            <div class="card">
+                <h3>Upload Data</h3>
+                <p>Ingest and process datasets (CSV, PDF, etc.).</p>
+            </div>
+
+            <div class="card">
+                <h3>Search</h3>
+                <p>Find people, numbers, locations and cases.</p>
+            </div>
+
+            <div class="card">
+                <h3>View Network</h3>
+                <p>Visualize connections and discover patterns.</p>
+            </div>
+
+            <div class="card">
+                <h3>Alerts</h3>
+                <p>Check recent alerts and suspicious activities.</p>
+            </div>
+
+            <div class="card">
+                <h3>Reports</h3>
+                <p>Generate and view investigation reports.</p>
+            </div>
+
+        </div>
+
+        <div class="content">
+
+            <div class="section">
+
+                <h3>Recent Investigations</h3>
+
+                <table>
+                    <tr>
+                        <th>Case ID</th>
+                        <th>Title</th>
+                        <th>Updated</th>
+                        <th>Status</th>
+                    </tr>
+
+                    <tr>
+                        <td>TN-2026-1187</td>
+                        <td>Financial Network</td>
+                        <td>2 hrs ago</td>
+                        <td><span class="status">In Progress</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>TN-2026-1132</td>
+                        <td>Organized Network</td>
+                        <td>5 hrs ago</td>
+                        <td><span class="status">Analysis</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>TN-2026-1098</td>
+                        <td>Communication Analysis</td>
+                        <td>1 day ago</td>
+                        <td><span class="status">In Progress</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>TN-2026-1043</td>
+                        <td>Cross-State Linkages</td>
+                        <td>2 days ago</td>
+                        <td><span class="status">Review</span></td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
